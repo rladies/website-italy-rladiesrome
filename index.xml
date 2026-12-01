@@ -17,7 +17,116 @@
 <width>144</width>
 </image>
 <generator>quarto-1.8.27</generator>
-<lastBuildDate>Thu, 22 Oct 2026 22:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 26 Nov 2026 23:00:00 GMT</lastBuildDate>
+<item>
+  <title>From Healthcare to Cappuccino: Exploring TidyTuesday Data with R</title>
+  <dc:creator>Federica Gazzelloni</dc:creator>
+  <link>https://rladiesrome.org/talks/2026/meetup/11272026_danielnavarro.html</link>
+  <description><![CDATA[ 
+
+
+
+
+<p>Registered Attendees (15 on Meetup + 48 on Luma)</p>
+<p>On November 27, 2026, <strong>R-Ladies Rome</strong> and <strong>Rome R Users Group</strong> welcomed <strong>Daniel Navarro</strong> and special guest <strong>Veneta Karamfilova</strong> for a practical session exploring two TidyTuesday datasets with R.</p>
+<p>From hospitals and pharmacies to the price of a cappuccino, the session brought together two different subjects with a shared starting point:</p>
+<blockquote class="blockquote">
+<p>How can we turn a question into a meaningful comparison and a clear visualisation?</p>
+</blockquote>
+<p>The examples offer an opportunity to practise data exploration while thinking carefully about what each measure represents. A count, a population-based indicator, and a measure of affordability can each tell a different story.</p>
+<section id="workshop-overview" class="level2">
+<h2 class="anchored" data-anchor-id="workshop-overview">🧩 Workshop Overview</h2>
+<section id="healthcare-facilities-with-daniel-navarro" class="level3">
+<h3 class="anchored" data-anchor-id="healthcare-facilities-with-daniel-navarro">Healthcare facilities with Daniel Navarro</h3>
+<p>Daniel’s practical exercise focused on <strong>healthcare facilities in urban centres across different countries</strong>, using TidyTuesday’s September 29 dataset, <em>Health metrics in urban centres worldwide</em>.</p>
+<p>The data come from the European Commission’s Joint Research Centre and its Global Human Settlement Urban Centre Database. The health component includes hospital and pharmacy counts, measures of facility density, population-based indicators, and the share of residents living within one kilometre of a facility.</p>
+<p>These variables provide several ways to explore the question, <strong>“How does my city compare?”</strong> Comparing the number of hospitals gives one perspective; relating those facilities to the population or urban area gives another. The exercise creates space to consider which comparison is appropriate for the question we want to answer.</p>
+<p>Facility availability also needs careful interpretation: a nearby hospital or a high facility count alone does not establish the quality, capacity, or affordability of care.</p>
+</section>
+<section id="cappuccino-data-with-veneta-karamfilova" class="level3">
+<h3 class="anchored" data-anchor-id="cappuccino-data-with-veneta-karamfilova">Cappuccino data with Veneta Karamfilova</h3>
+<p>Veneta contributed a coffee-themed exploration using TidyTuesday’s September 8 dataset, <strong>the Cappuccino Index</strong>.</p>
+<p>The index expresses the time a barista would need to work to afford a small cappuccino in their country. The accompanying café-level data include cappuccino prices, hourly wages, and location information, providing a useful example of how a familiar everyday purchase can become a question about affordability.</p>
+<p>The dataset also invites us to look beyond a country ranking. Sample sizes differ, prices vary within countries, and tips are excluded. Those details matter when interpreting comparisons and deciding how much confidence to place in a visual pattern.</p>
+</section>
+</section>
+<section id="recording" class="level2">
+<h2 class="anchored" data-anchor-id="recording">🎥 Recording</h2>
+<p>🎬 Watch the Recording</p>
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/vpFe2HFYR64" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<p>Revisit the session alongside the datasets and their documentation to try the examples at your own pace and explore questions of your own.</p>
+</section>
+<section id="what-youll-learn" class="level2">
+<h2 class="anchored" data-anchor-id="what-youll-learn">🧠 What You’ll Learn</h2>
+<p>The session and accompanying datasets provide opportunities to practise how to:</p>
+<ul>
+<li>frame a question before choosing variables or producing a chart</li>
+<li>explore real-world data with R</li>
+<li>distinguish facility counts, density, and population-based measures</li>
+<li>compare healthcare facilities across urban centres in different countries</li>
+<li>interpret cappuccino prices in relation to hourly wages</li>
+<li>consider sample sizes, variability, and data limitations</li>
+<li>create visualisations that make comparisons easier to understand</li>
+</ul>
+</section>
+<section id="resources-materials" class="level2">
+<h2 class="anchored" data-anchor-id="resources-materials">📦 Resources &amp; Materials</h2>
+<section id="session-materials" class="level3">
+<h3 class="anchored" data-anchor-id="session-materials">Session materials</h3>
+<ul>
+<li><a href="https://canva.link/1dozfi9yi58ec6z">R-Ladies Rome and Rome R Users Group introduction slides</a></li>
+<li><a href="https://luma.com/npplqmwf">Event page</a></li>
+</ul>
+</section>
+<section id="healthcare-facilities-dataset" class="level3">
+<h3 class="anchored" data-anchor-id="healthcare-facilities-dataset">Healthcare facilities dataset</h3>
+<ul>
+<li><a href="https://github.com/rfordatascience/tidytuesday/blob/main/data/2026/2026-09-29/readme.md">TidyTuesday: Health metrics in urban centres worldwide — overview and data dictionary</a></li>
+<li><a href="https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2026/2026-09-29/health.csv">Download the healthcare data (CSV)</a></li>
+<li><a href="https://github.com/Codijote/Rome-R-Ladies-20261127">Code workflow</a></li>
+</ul>
+</section>
+<section id="cappuccino-index-dataset" class="level3">
+<h3 class="anchored" data-anchor-id="cappuccino-index-dataset">Cappuccino Index dataset</h3>
+<ul>
+<li><a href="https://github.com/rfordatascience/tidytuesday/blob/main/data/2026/2026-09-08/readme.md">TidyTuesday: The Cappuccino Index — overview, sources, and data dictionary</a></li>
+<li><a href="https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2026/2026-09-08/cafe.csv">Download the café-level data (CSV)</a></li>
+<li><a href="https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2026/2026-09-08/cappuccino_index.csv">Download the country-level Cappuccino Index (CSV)</a></li>
+<li><a href="https://github.com/venetakaramfilova/TidyTuesday/tree/main/2026/2026-09-08">Code workflow</a></li>
+</ul>
+<p>The Cappuccino Index README includes an important cleaning note: some country names contain non-breaking spaces. Follow its cleaning instructions before matching or joining country names.</p>
+<p>For more datasets and ideas, visit the <a href="https://github.com/rfordatascience/tidytuesday">TidyTuesday repository</a>.</p>
+</section>
+</section>
+<section id="about-the-speakers" class="level2">
+<h2 class="anchored" data-anchor-id="about-the-speakers">🔊 About the Speakers</h2>
+<p><strong><a href="https://www.linkedin.com/in/daniel-navarrodan007/">Daniel Navarro</a></strong> has a background in administration and experience in public- and private-sector finance, including budgeting, financial accounting, and controlling. He uses R to develop his data analysis skills and prepared the practical healthcare-facilities exercise for this session.</p>
+<p><strong><a href="https://www.linkedin.com/in/venetakaramfilova/">Veneta Karamfilova</a></strong> works as a data analyst in the commercial private sector. An R enthusiast, she enjoys learning and using R in her free time and joined us as a special guest to share her exploration of the Cappuccino Index data.</p>
+</section>
+<section id="about-the-tutorial" class="level2">
+<h2 class="anchored" data-anchor-id="about-the-tutorial">💜 About the Tutorial</h2>
+<p>This workshop is part of the <strong>R-Ladies Rome Tutorials</strong> series, where we focus on practical skills, open resources, and collaborative learning.</p>
+<p>Two very different datasets can raise similar analytical questions: what should we compare, which measure should we use, and what does the data allow us to conclude? We encourage you to revisit the examples, experiment with a different visualisation, and share your questions and code with the community.</p>
+<p>Thank you to Daniel and Veneta for sharing their work, and to everyone who joined us to learn together.</p>
+<p>Explore past sessions on <a href="https://rladiesrome.org/">rladiesrome.org</a>, visit <a href="https://romerusersgroup.github.io/">Rome R Users Group</a>, and find upcoming events on our <a href="https://luma.com/rladiesrome">community calendar</a>.</p>
+<center>
+<a href="../../../talks/2026/meetup/10232026_federicagazzelloni.html">← Previous event</a> | <a href="../../../talks/2026/index.html">Back to 2026 events</a>
+</center>
+
+
+</section>
+
+<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
+  <category>R-Ladies Rome</category>
+  <category>Rome R Users Group</category>
+  <category>R</category>
+  <category>TidyTuesday</category>
+  <category>Data Visualisation</category>
+  <category>Health Data</category>
+  <guid>https://rladiesrome.org/talks/2026/meetup/11272026_danielnavarro.html</guid>
+  <pubDate>Thu, 26 Nov 2026 23:00:00 GMT</pubDate>
+  <media:content url="https://secure.meetupstatic.com/photos/event/a/2/2/highres_537302594.webp?w=1080" medium="image"/>
+</item>
 <item>
   <title>Machine Learning in Epidemiology with R — Part 2</title>
   <dc:creator>Federica Gazzelloni</dc:creator>
@@ -98,7 +207,7 @@
 <p>Thank you to everyone who joined and learned with us.</p>
 <p>Keep learning and exploring, subscribe to our <a href="https://www.youtube.com/@rladiesrome">YouTube channel</a>, and revisit past events on <a href="https://rladiesrome.org/">rladiesrome.org</a>.</p>
 <center>
-<a href="../../../talks/2026/meetup/09282026_federicagazzelloni.html">← Previous event</a> | <a href="../../../talks/2026/index.html">Back to 2026 events</a>
+<a href="../../../talks/2026/meetup/09282026_federicagazzelloni.html">← Previous event</a> | <a href="../../../talks/2026/11272026_danielnavarro.qmd">Next event →</a>
 </center>
 
 
@@ -1589,74 +1698,6 @@ Figure&nbsp;2: Rome Data Science Networking Event @ INGV
   <guid>https://rladiesrome.org/talks/2025/meetup/04272025_FedericaGazzelloni.html</guid>
   <pubDate>Sat, 26 Apr 2025 22:00:00 GMT</pubDate>
   <media:content url="https://secure.meetupstatic.com/photos/event/d/d/c/0/highres_527516768.webp?w=750" medium="image"/>
-</item>
-<item>
-  <title>AI, Actuarial Science, and R: A New Era of Risk Modeling</title>
-  <link>https://rladiesrome.org/talks/2025/meetup/03272025_FedericaGazzelloni.html</link>
-  <description><![CDATA[ 
-
-
-
-
-<p><code>Registered Attendees (61)</code></p>
-<section id="catch-the-recording" class="level2">
-<h2 class="anchored" data-anchor-id="catch-the-recording">Catch the Recording</h2>
-<p>We’re excited to share that the recording of <a href="https://federicagazzelloni.com/">Federica Gazzelloni</a>’s insightful talk is now available on our YouTube channel!</p>
-<section id="about-the-talk" class="level3">
-<h3 class="anchored" data-anchor-id="about-the-talk">🎙 About the Talk</h3>
-<p>In this session, Federica explores machine learning applications, ethical considerations, key trends and practical use cases that are shaping the future of risk modeling.</p>
-<p>Explore the critical need for transparency, fairness, and accountability in AI-driven decisions. Learn how AI tools are revolutionizing actuarial workflows, enabling actuaries to model risks with greater accuracy and efficiency.</p>
-<section id="key-takeaways" class="level4">
-<h4 class="anchored" data-anchor-id="key-takeaways">Key Takeaways:</h4>
-<ul>
-<li>🚀 AI is transforming actuarial science: It is increasingly common for people to use generative AI chatbots such as ChatGPT for coding help</li>
-<li>🌐 R provides powerful tools for predictive modeling</li>
-<li>🔧 Practical applications span across insurance &amp; risk management</li>
-</ul>
-<p>🎬 <code>Watch the Video Now</code> Simply click on the video below to catch up on the discussion:</p>
-<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/tah6-upp2qw" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
-</section>
-</section>
-<section id="about-the-speaker" class="level3">
-<h3 class="anchored" data-anchor-id="about-the-speaker">🧑 💼 About the Speaker</h3>
-<p><a href="https://federicagazzelloni.com/">Federica Gazzelloni</a> is the Lead Organizer of R-Ladies Rome. She works as an Independent Researcher, and an advocate for open knowledge-sharing in data science.</p>
-<p>She collaborates with various communities included the Actex Learning contributing to initiatives that promote actuarial education and inclusion in the field.</p>
-</section>
-<section id="material-of-the-talk" class="level3">
-<h3 class="anchored" data-anchor-id="material-of-the-talk">Material of the talk</h3>
-<ul>
-<li>GitHub Repo: <a href="https://github.com/Fgazzelloni/AI-Actuarial-Science-and-R" class="uri">https://github.com/Fgazzelloni/AI-Actuarial-Science-and-R</a></li>
-<li>Presentation: <a href="https://fgazzelloni.quarto.pub/ai-actuarial-science-and-r/" class="uri">https://fgazzelloni.quarto.pub/ai-actuarial-science-and-r/</a></li>
-</ul>
-</section>
-<section id="explore-more" class="level3">
-<h3 class="anchored" data-anchor-id="explore-more">📚 Explore More</h3>
-<p>For additional insights check out this latest materials and tutorials:</p>
-<ul>
-<li><a href="https://www.soa.org/49bd97/globalassets/assets/files/resources/research-report/2019/ethics-ai.pdf">Ethical Use of Artificial Intelligence for Actuaries-September 2019</a></li>
-<li><a href="https://humanrights.gov.au/sites/default/files/guidance_resource_ai_-_2022_v7-2_0.pdf">Guidance Resources: Artificial Intelligence and Discrimination in Insurance Pricing and Underwriting-December 2022</a></li>
-<li><a href="https://actuaries.org.uk/media/g4ymoxep/actuaries-using-data-science-and-artificial-intelligence-techniques.pdf">Actuaries using data science and artificial intelligence techniques-February 2024</a></li>
-<li><a href="https://www.actuaries.digital/2025/02/12/achieving-fairness-in-data-driven-decision-making/">Achieving Fairness in Data-Driven Decision Making-February 2025</a></li>
-<li><a href="https://www.youtube.com/watch?v=AfMa1CVUdXU">Joe Cheng - Summer is Coming: AI for R, Shiny, and Pharma</a></li>
-<li><a href="https://scibite.com/knowledge-hub/news/what-is-agentic-ai-and-is-there-a-role-for-ontologies/" class="uri">https://scibite.com/knowledge-hub/news/what-is-agentic-ai-and-is-there-a-role-for-ontologies/</a></li>
-<li><a href="https://www-infoworld-com.cdn.ampproject.org/c/s/www.infoworld.com/article/3848270/genai-tools-for-r-new-tools-to-make-r-programming-easier.html/amp/" class="uri">https://www-infoworld-com.cdn.ampproject.org/c/s/www.infoworld.com/article/3848270/genai-tools-for-r-new-tools-to-make-r-programming-easier.html/amp/</a></li>
-</ul>
-<p>Stay tuned for more exciting events and recordings from R-Ladies Rome! Let us know your thoughts in the comments.</p>
-<center>
-<a href="../../../talks/2025/meetup/02212025_IsabellaVelasquez.html">← Previous event</a> | <a href="../../../talks/2025/meetup/04272025_FedericaGazzelloni.html">Next event →</a>
-</center>
-
-
-</section>
-</section>
-
-<a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Back to top</a> ]]></description>
-  <category>AI</category>
-  <category>Open Source</category>
-  <category>Actuarial Science</category>
-  <guid>https://rladiesrome.org/talks/2025/meetup/03272025_FedericaGazzelloni.html</guid>
-  <pubDate>Wed, 26 Mar 2025 23:00:00 GMT</pubDate>
-  <media:content url="https://secure.meetupstatic.com/photos/event/3/9/3/6/600_526814646.webp?w=750" medium="image"/>
 </item>
 </channel>
 </rss>
