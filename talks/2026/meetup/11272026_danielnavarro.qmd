@@ -1,0 +1,109 @@
+---
+title: "From Healthcare to Cappuccino: Exploring TidyTuesday Data with R"
+subtitle: "R-Ladies Rome Tutorials"
+author: "Federica Gazzelloni"
+date: 2026-11-27
+image: "https://secure.meetupstatic.com/photos/event/a/2/2/highres_537302594.webp?w=1080"
+image-alt: "From Healthcare to Cappuccino — R-Ladies Rome and Rome R Users Group"
+description: "Daniel Navarro and Veneta Karamfilova explore healthcare facilities and the Cappuccino Index through practical data exploration and visualisation with R."
+categories:
+  - R-Ladies Rome
+  - Rome R Users Group
+  - R
+  - TidyTuesday
+  - Data Visualisation
+  - Health Data
+---
+
+Registered Attendees (15 on Meetup + 48 on Luma)
+
+On November 27, 2026, **R-Ladies Rome** and **Rome R Users Group** welcomed **Daniel Navarro** and special guest **Veneta Karamfilova** for a practical session exploring two TidyTuesday datasets with R.
+
+From hospitals and pharmacies to the price of a cappuccino, the session brought together two different subjects with a shared starting point:
+
+> How can we turn a question into a meaningful comparison and a clear visualisation?
+
+The examples offer an opportunity to practise data exploration while thinking carefully about what each measure represents. A count, a population-based indicator, and a measure of affordability can each tell a different story.
+
+## 🧩 Workshop Overview
+
+### Healthcare facilities with Daniel Navarro
+
+Daniel's practical exercise focused on **healthcare facilities in urban centres across different countries**, using TidyTuesday's September 29 dataset, *Health metrics in urban centres worldwide*.
+
+The data come from the European Commission's Joint Research Centre and its Global Human Settlement Urban Centre Database. The health component includes hospital and pharmacy counts, measures of facility density, population-based indicators, and the share of residents living within one kilometre of a facility.
+
+These variables provide several ways to explore the question, **“How does my city compare?”** Comparing the number of hospitals gives one perspective; relating those facilities to the population or urban area gives another. The exercise creates space to consider which comparison is appropriate for the question we want to answer.
+
+Facility availability also needs careful interpretation: a nearby hospital or a high facility count alone does not establish the quality, capacity, or affordability of care.
+
+### Cappuccino data with Veneta Karamfilova
+
+Veneta contributed a coffee-themed exploration using TidyTuesday's September 8 dataset, **the Cappuccino Index**.
+
+The index expresses the time a barista would need to work to afford a small cappuccino in their country. The accompanying café-level data include cappuccino prices, hourly wages, and location information, providing a useful example of how a familiar everyday purchase can become a question about affordability.
+
+The dataset also invites us to look beyond a country ranking. Sample sizes differ, prices vary within countries, and tips are excluded. Those details matter when interpreting comparisons and deciding how much confidence to place in a visual pattern.
+
+## 🎥 Recording
+
+🎬 Watch the Recording
+
+{{< video https://youtu.be/vpFe2HFYR64 >}}
+
+Revisit the session alongside the datasets and their documentation to try the examples at your own pace and explore questions of your own.
+
+## 🧠 What You'll Learn
+
+The session and accompanying datasets provide opportunities to practise how to:
+
+- frame a question before choosing variables or producing a chart
+- explore real-world data with R
+- distinguish facility counts, density, and population-based measures
+- compare healthcare facilities across urban centres in different countries
+- interpret cappuccino prices in relation to hourly wages
+- consider sample sizes, variability, and data limitations
+- create visualisations that make comparisons easier to understand
+
+## 📦 Resources & Materials
+
+### Session materials
+
+- [R-Ladies Rome and Rome R Users Group introduction slides](https://canva.link/1dozfi9yi58ec6z)
+- [Event page](https://luma.com/npplqmwf)
+
+
+### Healthcare facilities dataset
+
+- [TidyTuesday: Health metrics in urban centres worldwide — overview and data dictionary](https://github.com/rfordatascience/tidytuesday/blob/main/data/2026/2026-09-29/readme.md)
+- [Download the healthcare data (CSV)](https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2026/2026-09-29/health.csv)
+- [Code workflow](https://github.com/Codijote/Rome-R-Ladies-20261127)
+
+### Cappuccino Index dataset
+
+- [TidyTuesday: The Cappuccino Index — overview, sources, and data dictionary](https://github.com/rfordatascience/tidytuesday/blob/main/data/2026/2026-09-08/readme.md)
+- [Download the café-level data (CSV)](https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2026/2026-09-08/cafe.csv)
+- [Download the country-level Cappuccino Index (CSV)](https://raw.githubusercontent.com/rfordatascience/tidytuesday/main/data/2026/2026-09-08/cappuccino_index.csv)
+- [Code workflow](https://github.com/venetakaramfilova/TidyTuesday/tree/main/2026/2026-09-08)
+
+The Cappuccino Index README includes an important cleaning note: some country names contain non-breaking spaces. Follow its cleaning instructions before matching or joining country names.
+
+For more datasets and ideas, visit the [TidyTuesday repository](https://github.com/rfordatascience/tidytuesday).
+
+## 🔊 About the Speakers
+
+**[Daniel Navarro](https://www.linkedin.com/in/daniel-navarrodan007/)** has a background in administration and experience in public- and private-sector finance, including budgeting, financial accounting, and controlling. He uses R to develop his data analysis skills and prepared the practical healthcare-facilities exercise for this session.
+
+**[Veneta Karamfilova](https://www.linkedin.com/in/venetakaramfilova/)** works as a data analyst in the commercial private sector. An R enthusiast, she enjoys learning and using R in her free time and joined us as a special guest to share her exploration of the Cappuccino Index data.
+
+## 💜 About the Tutorial
+
+This workshop is part of the **R-Ladies Rome Tutorials** series, where we focus on practical skills, open resources, and collaborative learning.
+
+Two very different datasets can raise similar analytical questions: what should we compare, which measure should we use, and what does the data allow us to conclude? We encourage you to revisit the examples, experiment with a different visualisation, and share your questions and code with the community.
+
+Thank you to Daniel and Veneta for sharing their work, and to everyone who joined us to learn together.
+
+Explore past sessions on [rladiesrome.org](https://rladiesrome.org/), visit [Rome R Users Group](https://romerusersgroup.github.io/), and find upcoming events on our [community calendar](https://luma.com/rladiesrome).
+
+<center>[← Previous event](/talks/2026/meetup/10232026_federicagazzelloni.qmd) | [Back to 2026 events](/talks/2026/index.qmd)</center>
